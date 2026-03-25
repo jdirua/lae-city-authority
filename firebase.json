@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "lae-city-authority",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
